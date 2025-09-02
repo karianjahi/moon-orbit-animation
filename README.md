@@ -61,7 +61,7 @@ The CSS handles layout and animation:
 
 - The `background` is black to simulate space.
 
-- `.earth` is centered inside .space and styled as a glowing blue planet.
+- `.earth` is centered inside `.space` and styled as a glowing blue planet.
 
 - `.moon` is a smaller gray circle with a shadow for depth.
 
