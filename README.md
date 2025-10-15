@@ -84,7 +84,7 @@ animation: orbit 5s linear infinite;
 ## 🚀 Usage
 1. Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/moon-orbit-animation.git
+git clone https://github.com/karianjahi/moon-orbit-animation.git
 ```
 
 2. Open the project folder:
