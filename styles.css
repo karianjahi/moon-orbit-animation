@@ -2,7 +2,8 @@
 body {
     display: flex;
     height: 100vh;
-    place-items: center;
+    justify-content: center;
+    align-items: center;
     background-color: black;
     border: 2px solid white;
 }
@@ -10,7 +11,7 @@ body {
 .space {
     position: relative;
     top: 0%;
-    left: 50%;
+    left: 0%;
     height: 200px;
     width: 200px;
     /* border: 3px solid orange; */
@@ -18,21 +19,19 @@ body {
 
 .earth {
     position: absolute;
-    top: 25%;
-    left: 25%;
+    top: 50%;
+    left: 50%;
     width: 100px;
     height: 100px;
     border-radius: 50%;
     background-color: blue;
     box-shadow: 0px 0px 10px blue ;
-    
+    transform: translate(-50%, -50%);    
 }
 
 .orbit {
     position: absolute;
-    /* transform: translate(-50%, -50%); */
-    top: -50%;
-    left: -50%;
+    transform: translate(-50%, -50%);
     width: 200px;
     height: 200px;
     /* border: 3px solid red; */
@@ -45,17 +44,19 @@ body {
     width: 30px;
     height: 30px;
     left: 50%;
+    top: 0;
     border-radius: 50%;
     background-color: rgb(189, 183, 183);
     box-shadow: 0px 0px 5px gray ;
+    transform: translateX(-50%);
 }
 
 @keyframes orbit {
     0% {
-        transform: rotate(0deg);
+        transform: rotate(0deg) translate(-50%, -50%);
     }
 
     100% {
-        transform: rotate(360deg);
+        transform: rotate(360deg) translate(-50%, -50%);
     }
 }
